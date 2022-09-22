@@ -1,2 +1,3 @@
 # Where to find the SNOMED-CT mapping?
 The SNOMED CT mappings are available on ORPHAdata website at [https://www.orphadata.com/alignments/ ](https://www.orphadata.com/alignments/)where you can find the most recent map release regrouping the XLSX ORPHA-SNOMEDCT_Mapping_File_production and the release notes co-produced by Orphanet and SNOMED. Mapping files are usually released in October every year, and they are based on the July Nomenclature release of the same year.
+# The ICD-10 code that the clinician is using is not the same that Orphanet has mapped to
