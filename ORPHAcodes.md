@@ -1,2 +1,3 @@
 # Who is creating or updating an ORPHAcode to the Orphanet database?
 Propositions for the creation/modifications of ORPHAcodes are documented according to the most up-to-date literature by Orphanet Information Scientists (IS) with a medical/scientific background. These suggestions are then validated on a monthly basis by the Orphanet medical and scientific committee, composed by medical doctors and IS. When the committee is not able to make a clear decision based on the literature, medical experts of the field are consulted.
+# How can we be reassured that an ORPHAcode is up to date?
