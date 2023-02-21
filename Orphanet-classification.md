@@ -11,6 +11,5 @@ This process is called « linearisation », and a descriptive procedure is freel
 1. Save xml file 
 2. Open Excel and open xml file in xls 
 3. Select Open xml ‘As a read-only workbook'
-
-Then you can just save the file as an xls document 
-When you open the xls document, you will find the ORPHAcode in the 'AD' column and **the preferential parent in the 'X' column**. 
+-Then you can just save the file as an xls document 
+-When you open the xls document, you will find the ORPHAcode in the 'AD' column and **the preferential parent in the 'X' column**. 
