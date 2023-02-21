@@ -5,7 +5,7 @@ Orphanet repertories all rare diseases, defined according to the European legisl
 # How to find the "preferential parent" of a disorder in orphanet classification? How to access the information in the linearisation file?
 Each entity in the Orphanet nomenclature is assigned one preferred classification group reflecting the specialty or system it is more affected in the disease (or according to a set of explicit rules where no major affected system is recognisable). This is called a "**preferential parent**".  
 This attribution is done by Orphanet in order to enable the sorting out of all clinical entities by medical domain, and to avoid bias counting of multi-classified entities in statistical analysis when using Orphanet datasets.  
-This process is called « linearisation », and a descriptive procedure is freely available on the Orphanet website [Linearisation rules](https://www.orpha.net/orphacom/cahiers/docs/GB/Orphanet_linearisation_rules.pdf)
+This process is called « linearisation », and a descriptive procedure is freely available on the Orphanet website [Linearisation rules](https://www.orpha.net/orphacom/cahiers/docs/GB/Orphanet_linearisation_rules.pdf).
 
 ## How to find and access this information in the linearisation file downloadable from Orphadata [Nomenclature Pack](https://www.orphadata.com/pack-nomenclature/:  
 1. Save xml file 
