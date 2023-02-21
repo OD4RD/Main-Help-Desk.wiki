@@ -7,9 +7,9 @@ Each entity in the Orphanet nomenclature is assigned one preferred classificatio
 This attribution is done by Orphanet in order to enable the sorting out of all clinical entities by medical domain, and to avoid bias counting of multi-classified entities in statistical analysis when using Orphanet datasets.  
 This process is called « linearisation », and a descriptive procedure is freely available on the Orphanet website [Linearisation rules](https://www.orpha.net/orphacom/cahiers/docs/GB/Orphanet_linearisation_rules.pdf)
 
-## How to find and access this information in the .xml linearisation file downloadable from Orphadata [Nomenclature Pack](https://www.orphadata.com/pack-nomenclature/:  
+## How to find and access this information in the linearisation file downloadable from Orphadata [Nomenclature Pack](https://www.orphadata.com/pack-nomenclature/:  
 1. Save xml file 
 2. Open Excel and open xml file in xls 
 3. Select Open xml ‘As a read-only workbook'
 Then you can just save the file as an xls document 
-When you open the xls document, you will find the ORPHAcode in the AD column and **the preferential parent in the X column**. 
+When you open the xls document, you will find the ORPHAcode in the 'AD' column and **the preferential parent in the 'X' column**. 
