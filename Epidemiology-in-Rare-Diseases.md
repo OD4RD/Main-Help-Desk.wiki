@@ -1,0 +1,1 @@
+# What is the difference between prevalence and incidence numbers? How to calculate it in a context of a rare disease?
