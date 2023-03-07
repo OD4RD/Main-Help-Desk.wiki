@@ -6,6 +6,14 @@ Propositions for the creation/modifications of ORPHAcodes are documented accordi
 Orphanet repertories all rare diseases, defined according to the European legislation with a prevalence threshold of not more than 5 affected persons per 10 000 (Regulation (EC) N°141/2000 of the European Parliament and of the Council of 16 December 1999 on orphan medicinal products). Orphanet includes both genetic and non-genetic rare diseases. [As of July 2022, there are 6227 rare disorders in the Orphanet database, 73% of which are genetic disorders].
 
 # ORPHAcode inactivation
+**Why can’t I find an ORPHAcode anymore?**
+The Orphanet nomenclature of Rare Diseases evolves continuously according to knowledge development. Three situations can explain the removal of an ORPHAcode from the Orphanet nomenclature:
+* The disease is no longer rare in Europe; (In the EU, a rare disease, is one that affects no more than 1 person in 2,000).
+* Two diseases initially separately described are now recognized as a unique entity. One of the ORPHAcode is deprecated, the second is kept in the nomenclature. Orphanet stores this relationship for a better traceability;
+* The entity has been obsoleted for upkeep purposes (duplicates or categories that are not used anymore to organize the Orphanet classifications). Whenever possible, Orphanet suggests an ORPHAcode in use in replacement.
+
+In any case, the inactive ORPHAcodes are still available in the Orphanet nomenclature files along with the ORPHAcode suggested in replacement (when available).
+
 ## What happened to diseases & associated data that "disappear" from Orphanet webpage?
 ## If an entity in the ORPHA nomenclature is classified as "moved to" are we allowed to still use the ORPHAcode of this entity?
 If an entity has been deprecated it means there was an evolution of scientific knowledge (based on recent literature) and Orphanet assessed that the current representation is no longer accurate and a disease initially recognized independently is now described as part of another disease. Thus, the corresponding ORPHAcode has been inactivated and a relationship “moved to” is applied toward the target entity. The deprecated code should not be used anymore and the target ORPHAcode is the one recommended to use.
