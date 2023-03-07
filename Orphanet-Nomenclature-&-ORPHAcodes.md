@@ -1,6 +1,6 @@
 # ORPHAcode mean and format
-* ORPHAcodes should be written: ORPHA:XXX _e.g. ORPHA:355 Gaucher disease._
-The format of the ORPHAcode has no clinical meaning. The ORPHAcode is a random and never re-used number automatically assigned by the Database to every newly created entity. Shorter digits ORPHAcodes were created earlier in the lifespan of the Database and longer digits ORPHAcodes correspond to more recent creations.
+* **ORPHAcodes should be written: ORPHA:XXX** _e.g. ORPHA:355 Gaucher disease._
+**The format of the ORPHAcode has no clinical meaning.** The ORPHAcode is a random and never re-used number automatically assigned by the Database to every newly created entity. Shorter digits ORPHAcodes were created earlier in the lifespan of the Database and longer digits ORPHAcodes correspond to more recent creations.
 * **ORPHAcodes are unique**, and every clinical entity is attributed a **single and unique ORPHAcode**. However, some names looks like very similar, as they are variants or subtypes, and may make it seem like multiple codes exist for the same disorder (_e.g. Charco-Marie Tooth subtypes_). In order to identify the ORPHAcode that better suits your coding situation, you can refer to the classification level (i.e. Group of disorders, disorder or subtypes of disorder) and/or read the ORPHAcode’s definition and/or browse the Orphanet classification.
 
 # Orphanet Nomenclature update
