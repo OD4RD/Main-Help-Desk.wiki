@@ -5,4 +5,6 @@
 - it is improprer to use a code for an isolated malformation to describe a patient with a multisystemic disease
 - this incorrect usage misrepresents/overrepresents certain diseases, compromising data reliability
 3. Eventually give an example (e.g. Trisomy 21 + anorectal malformation)
-4. Use the RD CODE guidelines to support your claims and show what is officially recommended.
+4. Use the RD-CODE guidelines to support your claims and show what is officially recommended.
+
+# Coding undiagnosed rare diseases patients using ORPHA:616874
