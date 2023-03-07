@@ -11,5 +11,4 @@ We recommend to code the diagnosis of a patient with the most precise code avail
 4. Use the RD-CODE guidelines to support your claims and show what is officially recommended.
 
 # [RD-CODE](https://www.rd-code.eu/) official guidelines
-
-# Coding undiagnosed rare diseases patients using ORPHA:616874
+## Coding undiagnosed rare diseases patients using ORPHA:616874
