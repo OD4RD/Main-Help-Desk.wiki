@@ -2,11 +2,13 @@
 ## Who is creating or updating an ORPHAcode to the Orphanet database?
 Propositions for the creation/modifications of ORPHAcodes are documented according to the most up-to-date literature by Orphanet Information Scientists (IS) with a medical/scientific background. These suggestions are then validated on a monthly basis by the Orphanet medical and scientific committee, composed by medical doctors and IS. When the committee is not able to make a clear decision based on the literature, medical experts of the field are consulted.
 ## Why Orphanet does not create ORPHAcodes for "non specific" phenotypes (even if rare)?
+## Are non genetic diseases classified by ORPHAcodes?
+Orphanet repertories all rare diseases, defined according to the European legislation with a prevalence threshold of not more than 5 affected persons per 10 000 (Regulation (EC) N°141/2000 of the European Parliament and of the Council of 16 December 1999 on orphan medicinal products). Orphanet includes both genetic and non-genetic rare diseases. [As of July 2022, there are 6227 rare disorders in the Orphanet database, 73% of which are genetic disorders].
+
 # ORPHAcode inactivation
 ## If an entity in the ORPHA nomenclature is classified as „moved to…“ are we allowed to still use the ORPHAcode of this entity?
 If an entity has been deprecated it means there was an evolution of scientific knowledge (based on recent literature) and Orphanet assessed that the current representation is no longer accurate and a disease initially recognized independently is now described as part of another disease. Thus, the corresponding ORPHAcode has been inactivated and a relationship “moved to” is applied toward the target entity. The deprecated code should not be used anymore and the target ORPHAcode is the one recommended to use.
-
-Of note: on orpha.net, for deprecated entities you will find a text informing the users that the entity has been excluded from the Orphanet nomenclature and has been moved to a new code.
+_Of note: on orpha.net, for deprecated entities you will find a text informing the users that the entity has been excluded from the Orphanet nomenclature and has been moved to a new code._
 
 # How can we be reassured that an ORPHAcode is up to date?
 The Orphanet website is manually curated according to the most up to date clinical literature and is updated on a daily basis. The Orphanet Nomenclature Pack, however, is released once per year in July, therefore reflecting the state of the art of the Orphanet nomenclature at that precise time. If you think that an ORPHAcode coming from the nomenclature pack is not up to date, we suggest to look at the website to see if changes have been made by the Orphanet team. If you still think that an Orphanet entry is not up to date after looking at the website, we invite you to reach to us, and our team will be happy to re-analyze the concerned entity and eventually consult experts from the field.
