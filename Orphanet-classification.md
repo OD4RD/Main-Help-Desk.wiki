@@ -1,5 +1,10 @@
+# How can I browse the Orphanet classifications?
+
 # Why should rare diseases be preferentially classified by an ORPHAcode?
 Orphanet nomenclature is the only medical terminology specific to Rare Diseases. ORPHAcodes ensure that all rare diseases are visible in health information systems, by giving each rare disease its own unique traceable code, following evolution of knowledge and including all the newly described rare diseases. In other generic medical terminologies rare diseases are not flagged as 'rare' and are classified along with all the other diseases. As a result, it is not possible to answer question regarding the burden of RDs or the range of rare diseases affecting the patients in a given center/country. Moreover, implementation of ORPHAcodes provides a common language to enable interoperability of data, as ORPHAcodes are aligned with the main medical terminologies. Using ORPHAcodes allows to combine and share rare disease data across systems, such as hospitals, laboratories, biobanks and health records, allowing also cross-border sharing. Therefore, Integration of ORPHAcodes, along other medical terminologies such as ICD-10/11 is the only way to represent all rare patients in health and research information systems, allowing to gather more precise data and advocate for specific actions in the rare disease policies.
+
+# What is the Aggregation level?
+A subset of ORPHAcodes is recommended to be used for data sharing and statistical analysis at EU-level. This subset, based on the disorder level excluding groups and subtypes, establishes the “Aggregation level”. For every disorder or subtype of the Orphanet nomenclature, the aggregation level is provided in the Orphanet nomenclature file. For more details, see [here](https://www.rd-code.eu/wp-content/uploads/2020/06/Aggregation-Level.pdf).
 
 # What does is mean Orphanet classification is multihierarchical?
 
