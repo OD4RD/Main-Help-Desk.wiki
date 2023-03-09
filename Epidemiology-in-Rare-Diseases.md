@@ -1,8 +1,8 @@
 # What is the difference between prevalence and incidence?
 
-Incidence is a proportion of new cases that developed the disease in a defined period (e.g. annual incidence = # of new cases detected in a year). 
+Incidence is a proportion of **new cases that developed the disease** in a defined period (e.g. annual incidence = # of new cases detected in a year). 
 
-Prevalence is the proportion of all cases with the disease at a specific time. 
+Prevalence is the proportion of **all cases with the disease** at a specific time. 
 
 
 In practice... 
