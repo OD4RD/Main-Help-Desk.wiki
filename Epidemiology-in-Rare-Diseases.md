@@ -1,7 +1,7 @@
 # What is the difference between prevalence and incidence?
 
-**Incidence **is a proportion of **new cases that developed the disease** in a defined period (_e.g. annual incidence = number of new cases detected in a year_). 
-**Prevalence** is the proportion of **all cases with the disease at a specific time**. 
+**The epidemiological Incidence** is a proportion of **new cases that developed the disease** in a defined period (_e.g. annual incidence = number of new cases detected in a year_). 
+**The epidemiological Prevalence** is the proportion of **all cases with the disease at a specific time**. 
 
 Practical case: 
 * In 2020, 3 people developed 'Disease X' in the population of 100,000. The annual incidence of Disease X is 3 per 100,000 population in 2020. Disease X is not curable, but it is not lethal. There has been no case of Disease X before 2020. Therefore, the point prevalence of Disease X in 2020 is 3 per 100,000 population. 
