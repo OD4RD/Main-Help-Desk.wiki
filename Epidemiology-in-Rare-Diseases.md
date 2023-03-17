@@ -12,7 +12,7 @@ Practical case:
 
 # Orphanet classification of the age of onset 
 
-Age of onset is a part of the natural history of diseases. Orphanet has different categories of Age of onset to aid a better understanding of diseases and their course. 
+**Age of onset is a part of the natural history** of diseases. Orphanet has different categories of Age of onset to aid a better understanding of diseases and their course. 
 
      Antenatal: before birth
      Neonatal: from birth to the 4th week of life 
