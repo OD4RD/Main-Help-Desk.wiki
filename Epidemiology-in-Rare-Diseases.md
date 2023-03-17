@@ -1,6 +1,6 @@
 # What is the difference between prevalence and incidence?
 
-**The epidemiological Incidence** is a proportion of **new cases that developed the disease** in a defined period (_e.g. annual incidence = number of new cases detected in a year_). 
+**The epidemiological Incidence** is a proportion of **new cases that developed the disease** in a defined period (_e.g. annual incidence = the number of new cases detected in a year_). 
 **The epidemiological Prevalence** is the proportion of **all cases with the disease at a specific time**. 
 
 Practical case: 
@@ -8,6 +8,21 @@ Practical case:
 
 * In 2021, 2 people developed Disease X. The annual incidence is 2 per 100,000 population in 2021, but the point prevalence in 2021 is 5 per 100,000 population (3 from 2020 and 2 from 2021). 
 
+
+## Calculating point prevalence based on annual incidence 
+
+For some diseases, we only know their incidence rates. 
+If the disease lasts a long time, and the cure/death rates are relatively stable, we can calculate prevalence based on incidence. 
+
+     Point prevalence = (Annual incidence rate) x (Disease duration) 
+
+In practice... 
+     
+Two people developed Disease Y every year; in other words, the annual incidence of Disease Y is 2 per 100 000 population. Disease Y can be cured in 1.25 years. 
+
+     Point prevalence of Disease Y = 2 x 1.25 = 2.5
+     
+     The point prevalence of Disease Y is 2.5 per 100000 population
 
 
 # Orphanet classification of the age of onset 
