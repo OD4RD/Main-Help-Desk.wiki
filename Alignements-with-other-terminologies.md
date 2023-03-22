@@ -6,7 +6,7 @@ Orphanet Nomenclature and ORPHAcodes are progressively implemented in European r
 
 Specifically, ICD-10 and ICD-11 mappings are managed by a dedicated information scientist in the Orphanet Coordinating team at INSERM, US-14 (Paris, France), under the supervision of the Orphanet Scientific Director. 
 When a double validation is performed, a mention _“Validated”_ is attributed to the specific mapping (not visible on the website page but available on OrphaData). On the other hand, the mention _“Not yet validated”_ means that the coding is provisional and has been checked by only one medical expert within Orphanet. 
-_In both cases, if a misalignment is detected, you can contact us here https://github.com/OD4RD/Main-Help-Desk/issues/new/choose. The project manager will analyse your request and if needed, perform the modification._
+_In both cases, if a misalignment is detected, you can contact us [here](https://github.com/OD4RD/Main-Help-Desk/issues/new/choose). The project manager will analyse your request and if needed, perform the modification._
 
 ![alignements-ICD_March2023](https://user-images.githubusercontent.com/104562554/226891852-843b6928-5397-4241-a9cd-3fd4a8eb4357.png)
 
@@ -50,18 +50,47 @@ Orpha entity does not exist in ICD-10, Orphanet attribute a code corresponding t
 ### About ICD-10-clinical modification (ICD-10-CM) 
 ICD-10-CM codes are more granular than ICD-10 and can provide more information about patient care (ambulatory, expanded injury codes, combination codes for diagnosis/symptoms, etc). This classification has been authorised but is country-dependent  and not produced by WHO. Orphanet, as an international classification for rare diseases, aligns ORPHAcodes only with other international medical classification codes. We understand that countries needed to update ICD-10 over time while waiting for ICD-11 release, but it is technically impossible to align ORPHAcodes with all the country-specific ICD-10 systems that have been created. Our general advice is to use the ICD-10 source alignment provided by Orphanet to help you to find the right group and refine it step by step.  
 
+### Where can I find ORPHAcodes-ICD-10 mappings?
+If you are looking for a particular disease, you can search for it on the Orphanet website where related codes in other terminologies, including ICD-10, are displayed on every disease page. If you want to know more about the semantic relationships between ORPHAcodes and ICD-10 codes, you should either:
+* download the [Orphanet nomenclature files for coding](http://www.orphadata.org/cgi-bin/ORPHAnomenclature.html), 
+* use the [API](https://api.orphacode.org/), 
+* browse the [Orphanet datavisualisation tool](https://dataviz.orphacode.org/).
+
+### Why the ICD-10 code used by the clinician is not the same that Orphanet has mapped to?
+Orphanet tries to align ORPHAcodes to their best corresponding ICD-10 code, taking into consideration the main manifestations of a rare disease. However, every patient can show a different set of manifestations within a disease and an ICD-10 code is assigned to a patient also depending on the reason why the patient is visiting the hospital in the first place (therefore not necessarily corresponding to the patient’s main rare disease diagnosis). This is why, the ICD-10 code assigned to a patient in a specific context might not exactly correspond to the one reported in Orphanet. 
+
+## [ICD-11](https://icd.who.int/en)
+
+ICD-11 coding rules apply to all Orphanet clinical entities and specifically aim to cover the totality of entities at the "Disorder" classification level, which is the first level recommended to be used as the confirmed clinical diagnosis and the aggregation level for statistical reporting. Orphanet has defined specific guidelines for ICD-11 mapping: 
+* Subtypes of disorders are aligned with an ICD-11 code when an exact match exists, otherwise they inherit the ICD-11 code attributed to the disorder.
+* Groups of disorders are only aligned with an ICD-11 code when an exact match exists. 
+	
+The Orphanet entities are preferably aligned with four-character ICD-11 codes which correspond to the WHO-recommended level that should be used as the definitive clinical diagnosis and for statistical reporting. Indeed, a small proportion of the Orphanet clinical entities is included in ICD-11 and most of them are presented in the [Foundation ](https://icd.who.int/dev11/f/en) and not in the [MMS](https://icd.who.int/browse11/l-m/en). These diseases are represented by a **URI** that cannot be used in medical/public health practice.  
+
+Only cross-referencing with the Orphanet Nomenclature of rare diseases will allow to retrieve the "rare" status of a disease.
+The curation and update of the Orphanet Nomenclature of rare diseases is a very dynamic process: on average 10 clinical entities (ORPHAcodes) are created monthly.
+Up to date [March 2023], Orphanet aligned about 2000 ORPHAcodes with ICD-11 corresponding to 20% of Orphanet clinical entities at the disorder and subtype levels. 
+
+The RD domain is in constant evolution and new RD are discovered and characterised every month. This evolution of knowledge is carefully and continuously monitored by Orphanet. Moreover, Orphanet also collects all RD coding needs coming from RD experts and patients/caregivers. Orphanet then updates the Nomenclature of RD not only following this evolution of knowledge in the research and clinical literature, but also by consulting experts of the domain. Rare disease inclusion and modification in the Orphanet Nomenclature is evaluated by Orphanet according to standardised procedures, working with international rare disease expert networks.
+In this sense, ICD-11 is not indended to replace ORPHAcodes, as it does not provide the expert curation to include newly described rare disease.
+_Of note, Orphanet will provide more than 4000 ORPHAcodes alignments with ICD-11 entities by the end of May 2023._
+
+# [SNOMED-CT](https://www.snomed.org/)
+SNOMED-CT, as for “**Systematized Nomenclature of Medecine Clinical Terms**”, is a comprehensive, multilingual clinical healthcare terminology that enables the representation of clinical content in electronic health records and is currently used in more than eighty countries.  
+ 
+Orphanet, in collaboration with SNOMED-CT, publishes every year in October a [mapping files](https://www.orphadata.com/alignments/) on Orphadata, following an in depth validation process of all alignments between ORPHAcodes and SNOMED-IDs. 
+
+* SNOMED-CT is not a terminology dedicated to code rare diseases and it does not include any mention to specify if a given disease is rare or not. 
+* Rare diseases included in SNOMED-CT do not have a dedicated classification of rare diseases for data aggregation but are mixed together with non-rare diseases. Therefore, using only SNOMED-CT to code rare patients will not allow to retrieve any specific rare disease data nor to make any specific statistical analysis on rare diseases.
+* Interoperability with other systems that does not use SNOMED-CT and registers of rare diseases (using ORPHAcodes) is not granted just by using SNOMED-CT codification. 
+ 
+About the collaboration process: 
+1. ORPHANET is the only existing medical terminology dedicated to Rare Diseases. Orphanet produces the Nomenclature of rare diseases following the evolution of knowledge in the research and clinical literature and by consulting experts of the domain. Rare disease inclusion and modification in the Orphanet Nomenclature is evaluated by Orphanet according to standardized procedures, working with international rare disease expert networks. 
+ 
+2. The information produced by Orphanet is transmitted to SNOMED-CT as part of an ongoing collaboration. This proposed updated information is then evaluated directly by SNOMED-CT according to their internal rules for inclusion. Because of the different inclusion criteria, a 100% equivalence between the two nomenclatures is not possible to achieve. Therefore, despite the high level of alignment between both terminologies that consents an optimal level of interoperability, the entirety of rare disease is not represented in SNOMED CT. 
+
+### Where to find the SNOMED-CT mapping?
+The SNOMED CT mappings are available on ORPHAdata website at [https://www.orphadata.com/alignments/ ](https://www.orphadata.com/alignments/) where you can find the most recent map release regrouping the _XLSX ORPHA-SNOMEDCT_Mapping_File_production_ and the release notes co-produced by Orphanet and SNOMED-CT. _Mapping files are usually released in October every year, and they are based on the July Nomenclature release of the same year._
 
 
-# SNOMED-CT
-Official coding recommendations and collaborative work letter between NIH (SNOMED-CT) and Orphanet (ORPHAcodes) will be released soon.
-## Where to find the SNOMED-CT mapping?
-The SNOMED CT mappings are available on ORPHAdata website at [https://www.orphadata.com/alignments/ ](https://www.orphadata.com/alignments/)where you can find the most recent map release regrouping the XLSX ORPHA-SNOMEDCT_Mapping_File_production and the release notes co-produced by Orphanet and SNOMED. Mapping files are usually released in October every year, and they are based on the July Nomenclature release of the same year.
 
-# ICD-10 medical terminology
-
-## Where can I find ORPHAcodes-ICD-10 mappings?
-If you are looking for a particular disease, you can search for it on the Orphanet website where related codes in other terminologies, including ICD-10, are displayed on every disease page. If you want to know more about the semantic relationships between ORPHAcodes and ICD-10 codes, you should either download the [Orphanet nomenclature files for coding](http://www.orphadata.org/cgi-bin/ORPHAnomenclature.html), use the [API](https://api.orphacode.org/), or browse the [Orphanet datavisualisation tool](https://dataviz.orphacode.org/).
-
-## The ICD-10 code that the clinician is using is not the same that Orphanet has mapped to
-Orphanet tries to align ORPHAcodes to their best corresponding ICD-10 code, taking into consideration the main manifestations of a rare disease. However, every patient can show a different set of manifestations within a disease and an ICD-10 code is assigned to a patient also depending on the reason why the patient is visiting the hospital in the first place (therefore not necessarily corresponding to the patient’s main rare disease diagnosis). This is why, the ICD-10 code assigned to a patient in a specific context might not exactly correspond to the one reported in Orphanet. If, however, you think that an ORPHAcode is aligned to a wrong ICD-10 code, you can report it to Orphanet and it will be reviewed and eventually corrected.
-# ICD-11 Rare Diseases implementation & transcoding files
