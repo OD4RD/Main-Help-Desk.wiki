@@ -8,26 +8,23 @@ Practical case:
 
 * In 2021, 2 people developed Disease X. The annual incidence is 2 per 100,000 population in 2021, but the point prevalence in 2021 is 5 per 100,000 population (3 from 2020 and 2 from 2021). 
 
-
 ## Calculating point prevalence based on annual incidence 
 
 For some diseases, we only know their incidence rates. 
 If the disease lasts a long time, and the cure/death rates are relatively stable, we can calculate prevalence based on incidence. 
 
-     Point prevalence = (Annual incidence rate) x (Disease duration) 
+     **Point prevalence = (Annual incidence rate) x (Disease duration)**
 
-In practice... 
-     
+Practical case:
 Two people developed Disease Y every year; in other words, the annual incidence of Disease Y is 2 per 100 000 population. Disease Y can be cured in 1.25 years. 
-
-     Point prevalence of Disease Y = 2 x 1.25 = 2.5
+    * Point prevalence of Disease Y = 2 x 1.25 = 2.5
      
-     The point prevalence of Disease Y is 2.5 per 100000 population
-
+    * The point prevalence of Disease Y is 2.5 per 100,000 population
 
 # Orphanet classification of the age of onset 
 
-**Age of onset is a part of the natural history** of diseases. Orphanet has different categories of Age of onset to aid a better understanding of diseases and their course. 
+**Age of onset is a part of the natural history** of diseases. 
+Orphanet has different categories of age of onset to aid a better understanding of diseases and their course:
 
      Antenatal: before birth
      Neonatal: from birth to the 4th week of life 
