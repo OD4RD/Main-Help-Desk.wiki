@@ -5,7 +5,9 @@ Healthcare Information Systems worldwide predominantly use the **ICD** terminolo
 Orphanet Nomenclature and ORPHAcodes are progressively implemented in European rare disease registries and HIS. Alignments between the two terminologies enable interoperability helping to standardise the coding of rare diseases in all HIS, facilitating the identification of rare disease patients and allowing for a refined epidemiological surveillance of rare diseases thanks to improved data retrieval and analyses.
 
 Specifically, ICD-10 and ICD-11 mappings are managed by a dedicated information scientist in the Orphanet Coordinating team at INSERM, US-14 (Paris, France), under the supervision of the Orphanet Scientific Director. 
-When a double validation is performed, a mention _“Validated”_ is attributed to the specific mapping (not visible on the website page but available on OrphaData). On the other hand, the mention _“Not yet validated”_ means that the coding is provisional and has been checked by only one medical expert within Orphanet. 
+1. When a double validation is performed, a mention _“Validated”_ is attributed to the specific mapping (not visible on the website page but available on OrphaData). 
+2. On the other hand, the mention _“Not yet validated”_ means that the coding is provisional and has been checked by only one medical expert within Orphanet. 
+
 _In both cases, if a misalignment is detected, you can contact us [here](https://github.com/OD4RD/Main-Help-Desk/issues/new/choose). The project manager will analyse your request and if needed, perform the modification._
 
 ![alignements-ICD_March2023](https://user-images.githubusercontent.com/104562554/226891852-843b6928-5397-4241-a9cd-3fd4a8eb4357.png)
@@ -47,8 +49,8 @@ Orpha entity is display in the alphabetical index (i.e. ICD-10 search toolbar).
 5. _Sialidosis type 1, ORPHA:812_ aligned to E77.1, Relation: NTBT attributed 
 Orpha entity does not exist in ICD-10, Orphanet attribute a code corresponding to the closest entity. 
 
-### About ICD-10-clinical modification (ICD-10-CM) 
-ICD-10-CM codes are more granular than ICD-10 and can provide more information about patient care (ambulatory, expanded injury codes, combination codes for diagnosis/symptoms, etc). This classification has been authorised but is country-dependent  and not produced by WHO. Orphanet, as an international classification for rare diseases, aligns ORPHAcodes only with other international medical classification codes. We understand that countries needed to update ICD-10 over time while waiting for ICD-11 release, but it is technically impossible to align ORPHAcodes with all the country-specific ICD-10 systems that have been created. Our general advice is to use the ICD-10 source alignment provided by Orphanet to help you to find the right group and refine it step by step.  
+### How to establish the aligment between ORPHAcodes and ICD-10-CM instead of ICD-10?
+**ICD-10-Clinical Modification (ICD-10-CM) codes** are more granular than ICD-10 and can provide more information about patient care (outpatient care, expanded injury codes, combination codes for diagnosis/symptoms, etc). This classification has been authorised but is country-dependent  and not produced by WHO. Orphanet, as an international classification for rare diseases, aligns ORPHAcodes only with other international medical classification codes. We understand that countries needed to update ICD-10 over time while waiting for ICD-11 release, but it is technically impossible to align ORPHAcodes with all the country-specific ICD-10 systems that have been created. Our general advice is to use the ICD-10 source alignment provided by Orphanet to help you to find the right group and refine it step by step.  
 
 ### Where can I find ORPHAcodes-ICD-10 mappings?
 If you are looking for a particular disease, you can search for it on the Orphanet website where related codes in other terminologies, including ICD-10, are displayed on every disease page. If you want to know more about the semantic relationships between ORPHAcodes and ICD-10 codes, you should either:
@@ -91,6 +93,17 @@ About the collaboration process:
 
 ### Where to find the SNOMED-CT mapping?
 The SNOMED CT mappings are available on ORPHAdata website at [https://www.orphadata.com/alignments/ ](https://www.orphadata.com/alignments/) where you can find the most recent map release regrouping the _XLSX ORPHA-SNOMEDCT_Mapping_File_production_ and the release notes co-produced by Orphanet and SNOMED-CT. _Mapping files are usually released in October every year, and they are based on the July Nomenclature release of the same year._
+
+# [UMLS](https://www.nlm.nih.gov/research/umls/index.html)
+ 
+* The UMLS, or **Unified Medical Language System** is a set of files and software that brings together many [health and biomedical vocabularies and standards](https://www.nlm.nih.gov/research/umls/sourcereleasedocs/index.html) to enable interoperability between computer systems.
+ 
+* ORPHAcodes are aligned with UMLS terminology with **an exact relationship**. Orphanet started a close collaboration with UMLS to update and increase the number of alignments by the end of 2023.
+
+### Is it possible to convert OMIM and HPO directly to ORPHAcode?
+* Orphanet database of RD is annotated with the **Human Phenotype Ontology (HPO)** terms, a standardized and controlled terminology covering phenotypic abnormalities in human diseases. The description of RD by HPO terms can be found on [Orphanet](https://www.orpha.net/consor4.01/www/cgi-bin/Disease_HPOTerms.php?lng=EN) and [Orphadata](https://www.orphadata.com/phenotypes/).
+
+* The mapping between **Online Mendelian Inheritance in Man (OMIM)** and Orphanet is not fully possible. Indeed, alignment is qualified following 3 different relationships: exact, NTBT (narrower term to broader term) or BTNT (broader term to narrower term). The direct conversion is only possible for the **exact mapping**. On the Orphanet website, you can use the search tool using an OMIM number. The output will give you all the ORPHAcodes linked to this OMIM number.
 
 
 
