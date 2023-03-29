@@ -1,5 +1,5 @@
 # **DataVIZ**
-[DataViz](https://dataviz.orphacode.org/)
+The [Orphanet datavisualisation tool](https://dataviz.orphacode.org/) is the recommended tool to visualise and browse Orphanet classifications.
 
 # **ORDO**
 
