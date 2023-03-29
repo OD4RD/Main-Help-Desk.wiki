@@ -18,10 +18,15 @@ This decision was taken during the [RD-ACTION project](https://www.rd-code.eu/fa
 
 # ORPHAcode creation 
 ## Why Orphanet does not create ORPHAcodes for "non-specific" phenotypes? (Use case of Intellectual disabilities syndromes)
-Non-specific clinical features such as developmental delay, speech disorders, intellectual disability (ID)and non-specific dysmorphic facial features, even in the presence of a genetic diagnosis, do not automatically grant the creation of a new syndrome in Orphanet, even if the non-specific phenotype is rare. 
-This is why the code **'Non-specific syndromic intellectual disability', ORPHA:528084** has been created in Orphanet, to group those genes that present with ID but do not have a specific and clinically clearly recognisable phenotype. This is different in the case of a specific facial dysmorphism, that renders the disorder clinically recognisable.
+Non-specific clinical features such as developmental delay, speech disorders, intellectual disability (ID) and non-specific dysmorphic facial features, even in the presence of a genetic diagnosis, do not automatically grant the creation of a new syndrome in Orphanet, even if the non-specific phenotype is rare. 
+
+This is why the code '**_Non-specific syndromic intellectual disability_', ORPHA:528084** has been created in Orphanet, to group those genes that present with ID but do not have a specific and clinically clearly recognisable phenotype. This is different in the case of a specific facial dysmorphism, that renders the disorder clinically recognisable.
+
 More and more with the use of genetics and deep sequencing technologies, new “diseases” that are linked to mutations in specific genes are defined, but other than intellectual disability and a handful of unspecific signs have nothing in common. Unfortunately, there is no global consensus on how to treat the discovery of those “new diseases”. 
-There is a genetic approach that is in favor of the interpretation '1 gene = 1 disease'. However, a more clinical oriented approach, that respects the notion of disease endorsed by the WHO, is in favor of considering '1 clinically recognizable phenotype = 1 disease'. In Orphanet we firmly believe that all diseases should be defined as clinically recognisable entities, and more so when we consider the unequal access to genetic diagnostic methods worldwide.
+There is a genetic approach that is in favor of the interpretation '1 gene = 1 disease'. 
+However, a more clinical oriented approach, that respects the notion of disease endorsed by the WHO, is in favor of considering '**1 clinically recognizable phenotype = 1 disease**'. 
+In Orphanet we firmly believe that all diseases should be defined as clinically recognisable entities, and more so when we consider the unequal access to genetic diagnostic methods worldwide.
+
 In order to objectify the decision of when to link the gene(s) to a specific or non-specific ID entity, Orphanet has developed a decisional diagram to assist in the process. This diagram defines syndromic IDs by the presence of congenital malformations, dysmorphic features and/or specific phenotypes (_e.g. sensorineural deafness, obesity, etc._). 
 Syndromic ID entities are considered specific if the combination of recognisable congenital anomalies and dysmorphic or specific features are described in at least 30% of reported patients (with a minimum of 2 patients). 
 **However, specific facial dysmorphic features when reported should be interpreted cautiously taking into consideration the variable facial features of the background population.**
