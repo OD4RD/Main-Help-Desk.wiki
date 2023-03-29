@@ -1,5 +1,15 @@
 **The Orphanet nomenclature is aligned with other international terminologies and reference databases (including ICD-10, ICD-11, SNOMED-CT, OMIM, UMLS, MeSH, MedDRA, and GARD) in order to enable interoperability between different Health Information Systems (HIS).**
 
+![alignements-ICD-SNOMED_March2023](https://user-images.githubusercontent.com/104562554/228504185-96cf356a-e4e9-4aec-b44c-dee6e23b6ef0.png)
+
+NB: Some percentages may appear abnormally low for different reasons:
+* Orphanet’s mapping rules are adapted according to the targeted terminology.
+(e.g. Orphanet/SNOMED-CT collaboration only aims to align exact concepts; In ICD-10 mapping, group of disorders registered on Orphanet are only aligned with an exact relationship.)
+* Ongoing alignment process 
+(e.g. Orphanet/WHO collaboration for rare diseases implementation in ICD-11) 
+
+We will do our best to publish updated procedures on the Orphanet website and gather some key points here for the GitHub community! 
+
 # International Classification of Diseases (ICD), WHO
 Healthcare Information Systems worldwide predominantly use the **ICD** terminology,  produced by the **World Health Organization (WHO**), for coding purposes. 
 Orphanet Nomenclature and ORPHAcodes are progressively implemented in European rare disease registries and HIS. Alignments between the two terminologies enable interoperability helping to standardise the coding of rare diseases in all HIS, facilitating the identification of rare disease patients and allowing for a refined epidemiological surveillance of rare diseases thanks to improved data retrieval and analyses.
@@ -9,16 +19,6 @@ Specifically, ICD-10 and ICD-11 mappings are managed by a dedicated information 
 2. On the other hand, the mention _“Not yet validated”_ means that the coding is provisional and has been checked by only one medical expert within Orphanet. 
 
 _In both cases, if a misalignment is detected, you can contact us [here](https://github.com/OD4RD/Main-Help-Desk/issues/new/choose). The project manager will analyse your request and if needed, perform the modification._
-
-![alignements-ICD_March2023](https://user-images.githubusercontent.com/104562554/226891852-843b6928-5397-4241-a9cd-3fd4a8eb4357.png)
-
-NB: Some percentages may appear abnormally low for different reasons:
-* Orphanet’s mapping rules are adapted according to the targeted terminology.
-(e.g. Orphanet/SNOMED-CT collaboration only aims to align exact concepts; In ICD-10 mapping, group of disorders registered on Orphanet are only aligned with an exact relationship.)
-* Ongoing alignment process 
-(e.g. Orphanet/WHO collaboration for rare diseases implementation in ICD-11) 
- 
-We will do our best to publish updated procedures on the Orphanet website and gather some key points here for the GitHub community! 
 
 ## [ICD-10](https://icd.who.int/browse10/2019/en)
 
@@ -76,6 +76,19 @@ Up to date [March 2023], Orphanet aligned about 2000 ORPHAcodes with ICD-11 corr
 The RD domain is in constant evolution and new RD are discovered and characterised every month. This evolution of knowledge is carefully and continuously monitored by Orphanet. Moreover, Orphanet also collects all RD coding needs coming from RD experts and patients/caregivers. Orphanet then updates the Nomenclature of RD not only following this evolution of knowledge in the research and clinical literature, but also by consulting experts of the domain. Rare disease inclusion and modification in the Orphanet Nomenclature is evaluated by Orphanet according to standardised procedures, working with international rare disease expert networks.
 In this sense, ICD-11 is not indended to replace ORPHAcodes, as it does not provide the expert curation to include newly described rare disease.
 _Of note, Orphanet will provide more than 4000 ORPHAcodes alignments with ICD-11 entities by the end of May 2023._
+
+### ICD-11 examples
+1. _Alexander disease (ORPHAcode:58)_ aligned to 8A44.2 in the MMS and 2023359698 in the foundation, Relation: Exact specific code  
+Orpha entity is displayed in the ICD-11 MMS terminology. Exactly the same concept.  
+ 
+2. _Rheumatic fever (ORPHAcode:3099)_ aligned to 1B40-1B41 in the MMS and 2058300982-535094176 respectively in the foundation, Relation: BTNT specific code 
+Orpha entity is broader than the ICD-11 MMS entity but they represent the same concept.   
+ 
+3. _Systemic monochloroacetate poisoning (ORPHAcode:90069)_ aligned to NE61 in the MMS and 1119330136 in the foundation, Relation: NTBT attributed  
+Orpha entity does not exist in ICD-11 MMS terminology, Orphanet attribute a code corresponding to the closest entity.  
+ 
+4. _Kennedy disease (ORPHAcode:481)_ aligned to 8B61.4 in the MMS and 1604214898 in the foundation, Relation: NTBT index term 
+Orpha entity is displayed in foundation but not in the MMS (linearization effect), entity appears in the alphabetical index (_i.e. ICD-11 MMS search toolbar_)  
 
 # [SNOMED-CT](https://www.snomed.org/)
 SNOMED-CT, as for “**Systematized Nomenclature of Medecine Clinical Terms**”, is a comprehensive, multilingual clinical healthcare terminology that enables the representation of clinical content in electronic health records and is currently used in more than eighty countries.  
