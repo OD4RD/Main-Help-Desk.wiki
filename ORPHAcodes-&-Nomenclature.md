@@ -51,7 +51,8 @@ _Example: ORPHA:98836 Bilineal acute leukemia, initially recognized as a unique 
 * The ORPHAcode is obsoleted for upkeep purposes encompassing exact duplicate of another existing clinical entity, unclear entity that connot be precisely characterised, only one published case in the litterature, or organisational category that is no longer in use. In case of duplication, a relationship is provided between the obsoleted ORPHAcode and the ORPHAcode retained in the Orphanet nomenclature (“referred to” relationship). Otherwise, a relationship between the obsoleted ORPHAcode and an active ORPHAcode is suggested only if relevant.
 _Example: ORPHA:480773 Fibular aplasia-tibial campomelia-oligosyndactyly syndrome is obsoleted because it duplicates ORPHA:2492 FATCO syndrome, that is the ORPHAcode of replacement._
 
-In any case, it belongs to the user to make sure that the ORPHAcode of replacement is adapted to setting.
+_Of note: on orpha.net, for deprecated and obsoleted entities a text informing the users that the entity has been excluded from the Orphanet nomenclature and has been respectively 'moved to' or 'refered to' a new code is visible at the bottom of the page._
+In any case, it belongs to the user to make sure that the ORPHAcode of replacement (target ORPHAcode) is adapted to setting.
 
 ## What happened to diseases & associated data that "disappear" from Orphanet webpage?
 Indeed, Orphanet entities can be inactived for different and justified reasons (Obsolescence, deprecation or non-rare) and associated data are then unlinked from the entity since they are considered out of the Rare Diseases scope.
@@ -61,7 +62,6 @@ Orphanet does not provide list of inactivated entities each year. To overcome th
 * IS can also extract ‘PatAls’ file from Plator tool and use Excel filters, for which a recent training has been provided [IS tools for Orphanet](https://network.orphanet.org/training-sessions-2023/).
 
 ## If an entity in the ORPHA nomenclature is classified as "moved to" are we allowed to still use the ORPHAcode of this entity?
-If an entity has been deprecated it means there was an evolution of scientific knowledge (based on recent literature) and Orphanet assessed that the current representation is no longer accurate and a disease initially recognized independently is now described as part of another disease. Thus, the corresponding ORPHAcode has been inactivated and a relationship “moved to” is applied toward the target entity. The deprecated code should not be used anymore and the target ORPHAcode is the one recommended to use.
-_Of note: on orpha.net, for deprecated entities you will find a text informing the users that the entity has been excluded from the Orphanet nomenclature and has been moved to a new code._
+If an entity has been deprecated it means there was an evolution of scientific knowledge (based on recent literature) and Orphanet assessed that the current representation is no longer accurate and a disease initially recognized independently is now described as part of another disease. Thus, the corresponding ORPHAcode has been inactivated and a relationship 'moved to' is applied toward the target entity. The deprecated code should not be used anymore and the target ORPHAcode is the one recommended to use.
 
 
