@@ -11,7 +11,9 @@ Practical case:
 ## Rarity of diseases
 
 Orphanet recognizes a disease when its Point Prevalence is <1/2000 population (no more than 50/100,000 population). 
+
 Annual incidence is NOT an indicator to consider the rarity of diseases. 
+
 However, for malignant tumors (cancer), we apply an annual incidence of <6/100,000 population, which is a criterion developed by RareCareNet that Orphanet follows. 
 
 ## Calculating point prevalence based on annual incidence 
