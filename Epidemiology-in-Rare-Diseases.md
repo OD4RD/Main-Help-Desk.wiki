@@ -10,7 +10,7 @@ Practical case:
 
 ## Rarity of diseases
 
-Orphanet recognizes a disease when its Point Prevalence is <1/2000 population (no more than 50/100,000 population). 
+Orphanet recognizes a disease rare when its Point Prevalence is <1/2000 population (no more than 50/100,000 population). 
 
 Annual incidence is NOT an indicator to consider the rarity of diseases. 
 
@@ -24,7 +24,7 @@ If the disease lasts a long time, and the cure/death rates are relatively stable
      **Point prevalence = (Annual incidence rate) x (Disease duration)**
 
 Practical case:
-Two people developed Disease Y every year; in other words, the annual incidence of Disease Y is 2 per 100 000 population. Disease Y can be cured in 1.25 years. 
+Two people develop Disease Y yearly; in other words, the annual incidence of Disease Y is 2 per 100 000 population. Disease Y can be cured in 1.25 years. 
     * Point prevalence of Disease Y = 2 x 1.25 = 2.5
      
     * The point prevalence of Disease Y is 2.5 per 100,000 population
@@ -32,7 +32,7 @@ Two people developed Disease Y every year; in other words, the annual incidence 
 # Orphanet classification of the age of onset 
 
 **Age of onset is a part of the natural history** of diseases. 
-Orphanet has different categories of age of onset to aid a better understanding of diseases and their course:
+Orphanet has different categories of the  age of onset to aid a better understanding of diseases and their course:
 
      Antenatal: before birth
      Neonatal: from birth to the 4th week of life 
@@ -41,7 +41,7 @@ Orphanet has different categories of age of onset to aid a better understanding 
      Adolescence: from 12 to 18 years
      Adult: From 19 to 65 years
      Elderly: After 65 years
-     All age: from birth to adulthood without peak of onset
+     Allagese: from birth to adulthood without peak onset
 
 
 
