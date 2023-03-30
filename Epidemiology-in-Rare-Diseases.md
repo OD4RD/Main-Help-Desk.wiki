@@ -8,6 +8,12 @@ Practical case:
 
 * In 2021, 2 people developed Disease X. The annual incidence is 2 per 100,000 population in 2021, but the point prevalence in 2021 is 5 per 100,000 population (3 from 2020 and 2 from 2021). 
 
+## Rarity of diseases
+
+Orphanet recognizes a disease when its Point Prevalence is <1/2000 population (no more than 50/100,000 population). 
+Annual incidence is NOT an indicator to consider the rarity of diseases. 
+However, for malignant tumors (cancer), we apply an annual incidence of <6/100,000 population, which is a criterion developed by RareCareNet that Orphanet follows. 
+
 ## Calculating point prevalence based on annual incidence 
 
 For some diseases, we only know their incidence rates. 
