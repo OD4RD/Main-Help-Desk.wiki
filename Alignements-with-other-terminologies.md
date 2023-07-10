@@ -1,6 +1,8 @@
 **The Orphanet nomenclature is aligned with other international terminologies and reference databases (including ICD-10, ICD-11, SNOMED-CT, OMIM, UMLS, MeSH, MedDRA, and GARD) in order to enable interoperability between different Health Information Systems (HIS).**
 
 ![alignements-ICD-SNOMED_March2023](https://user-images.githubusercontent.com/104562554/228594532-d1f65e3b-385d-4bb1-9f18-767146df8937.png)
+![alignements-ICD-SNOMED_OMIM_June2023](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/7fc7524b-a6d4-488d-a33c-a20a5d72ee99)
+
 
 NB: Some percentages may appear abnormally low for different reasons:
 * Orphanet’s mapping rules are adapted according to the targeted terminology.
