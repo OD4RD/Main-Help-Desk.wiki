@@ -6,7 +6,7 @@ The format of the ORPHAcode has **no clinical meaning**. The ORPHAcode is a rand
 # Orphanet Nomenclature update
 The Orphanet nomenclature of Rare Diseases is updated on a **daily basis**. However, to ensure continuity in the coding process of RD, the Orphanet nomenclature files for coding are delivered on an annual basis, in July. The previous versions stay available on the [RD-CODE GitHub](https://github.com/orphanet-rare-diseases-issues/RD-CODE) project as well as the change logs.
 
-![Numbers_clinicalentities_June2023](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/4192b7f3-e12e-444a-903b-ea63e33492ae)
+![Numbers_clinicalentities_June2023](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/689fd0b6-5077-4459-a72d-f87b26bfd86b)
 
 
 ## How can we be reassured that an ORPHAcode is up to date?
