@@ -90,8 +90,7 @@ Orphanet uses the following annotation system to define the nature of the corres
 * **Attributed code**: The Orphanet entity designated by an ORPHAcode has no matching terms at all in ICD-11 and the ICD-11 MMS code assigned corresponds to the closest entity according to Orphanet’s rules used (ICD-11 MMS code attributed by Orphanet)
 
 ### ICD-11 examples
-1. _Alexander disease (ORPHAcode:58)_ aligned to 8A44.2 in the MMS and 2023359698 in the foundation, Relation: Exact specific code  
--> Orpha entity is displayed in the ICD-11 MMS terminology. Exactly the same concept.  
+1. _Alexander disease (ORPHAcode:58)_ aligned to 8A44.2 in the MMS and 2023359698 in the foundation, Relation: Exact specific code -> Orpha entity is displayed in the ICD-11 MMS terminology. Exactly the same concept.  
  
 2. _Rheumatic fever (ORPHAcode:3099)_ aligned to 1B40-1B41 in the MMS and 2058300982-535094176 respectively in the foundation, Relation: BTNT specific code 
 -> Orphanet entity is broader (=BTNT) than the ICD-11 MMS entity but they include the same concept (=specific code).    
