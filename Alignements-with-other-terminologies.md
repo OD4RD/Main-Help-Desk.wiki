@@ -71,7 +71,7 @@ The Orphanet entities are preferably aligned with four-character ICD-11 codes wh
 
 Only cross-referencing with the Orphanet Nomenclature of rare diseases will allow to retrieve the "rare" status of a disease.
 The curation and update of the Orphanet Nomenclature of rare diseases is a very dynamic process: on average 10 clinical entities (ORPHAcodes) are created monthly.
-Up to date [June 2023], Orphanet aligned about 5000 ORPHAcodes with ICD-11 corresponding to 20% of Orphanet clinical entities at the disorder and subtype levels. 
+Up to date [June 2023], Orphanet aligned about 5000 ORPHAcodes with ICD-11 corresponding to 62% of Orphanet clinical entities at the disorder and 66% at subtype levels. 
 
 The RD domain is in constant evolution and new RD are discovered and characterised every month. This evolution of knowledge is carefully and continuously monitored by Orphanet. Moreover, Orphanet also collects all RD coding needs coming from RD experts and patients/caregivers. Orphanet then updates the Nomenclature of RD not only following this evolution of knowledge in the research and clinical literature, but also by consulting experts of the domain. Rare disease inclusion and modification in the Orphanet Nomenclature is evaluated by Orphanet according to standardised procedures, working with international rare disease expert networks.
 In this sense, ICD-11 is not indended to replace ORPHAcodes, as it does not provide the expert curation to include newly described rare disease.
