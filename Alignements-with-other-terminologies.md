@@ -26,16 +26,16 @@ Rare diseases of the Orphanet nomenclature have been aligned to, or attributed, 
 Orphanet uses the following annotation system to define the nature of the correspondance between an ORPHAcode and the associated ICD-10 code(s): 
 
 **Proximity relationships:** 
-* **Exact**: The Orphanet entity and the ICD-10 code have the same range of application, they describe the same pathological entity 
-*  **BTNT** (broader term to narrower term): The Orphanet entity has a broader range than the ICD-10 code used to represent it 
-* **NTBT** (narrower term to broader term): The Orphanet entity has a narrower range than the ICD-10 code used to represent it 
-* **ND** (not yet decided or unable to decide) is reserved for complex cases when the alignment cannot be qualified by any of the preceding labels 
+* **Exact**: The Orphanet entity designated by an ORPHAcode and the ICD-10 code used have the same range of application, they describe the same pathological entity (The two concepts are equivalent)
+*  **BTNT** (broader term to narrower term): The Orphanet entity designated by an ORPHAcode has a broader range than the ICD-10 code used to represent it (ORPHAcode is broader than the ICD-10 code)
+* **NTBT** (narrower term to broader term): The Orphanet entity designated by an ORPHAcode has a narrower range than the ICD-10 code used to represent it (ORPHAcode is narrower than the ICD-10 code)
+* **ND** (not yet decided or unable to decide): This relation is reserved for complex cases when the alignment cannot be qualified by any of the existing labels (not yet decided/unable to decide)
 	 
 **Specificity relationships:**  
-* **Specific code**: Indicates that the Orphanet entity match with an ICD main term that has its own code in ICD-10 
-* **Inclusion term**: Indicates that the Orphanet entity match with an ICD term that does not have its own code, but is rather displayed in the ICD-10 tabulated list under the code and main term. 
-* **Index term**: Indicates that the Orphanet entity match with an ICD term that does not have its own code and that is only displayed in the Alphabetical Index. 
-* **Attributed code**: Indicates that the Orphanet entity has no matching term at all in ICD-10 and the ICD-10 code of its closest corresponding entity according to Orphanet’s rules is used. 
+* **Specific code**: The Orphanet entity designated by an ORPHAcode corresponds specifically to one or several ICD-10 main term(s) and has own code(s) in ICD-10 (ORPHAcode has its own code in the ICD-10)
+* **Inclusion term**: The Orphanet entity designated by an ORPHAcode is matched by an ICD-10 term that does not have its own code, but is rather displayed in the ICD-10 tabulated list under the code and main term of an ICD-10 category (Orphanet entity included under an ICD-10 category and has not its own code)
+* **Index term**: The Orphanet entity designated by an ORPHAcode is matched by an ICD-10 term does not have its own code and that is only displayed in the ICD-10 alphabetical index (Orphanet entity listed in the ICD-10 Index)
+* **Attributed code**: The Orphanet entity designated by an ORPHAcode has no matching term at all in ICD-10 and the ICD-10 code assigned corresponds to the closest entity according to Orphanet’s rules (ICD-10 code attributed by Orphanet)
 
 ### ICD-10 examples
 1. _Paroxysmal nocturnal hemoglobinuria, ORPHA:447_ aligned to D59.5, Relation: Exact specific code
@@ -71,24 +71,36 @@ The Orphanet entities are preferably aligned with four-character ICD-11 codes wh
 
 Only cross-referencing with the Orphanet Nomenclature of rare diseases will allow to retrieve the "rare" status of a disease.
 The curation and update of the Orphanet Nomenclature of rare diseases is a very dynamic process: on average 10 clinical entities (ORPHAcodes) are created monthly.
-Up to date [March 2023], Orphanet aligned about 2000 ORPHAcodes with ICD-11 corresponding to 20% of Orphanet clinical entities at the disorder and subtype levels. 
+Up to date [June 2023], Orphanet aligned about 5000 ORPHAcodes with ICD-11 corresponding to 20% of Orphanet clinical entities at the disorder and subtype levels. 
 
 The RD domain is in constant evolution and new RD are discovered and characterised every month. This evolution of knowledge is carefully and continuously monitored by Orphanet. Moreover, Orphanet also collects all RD coding needs coming from RD experts and patients/caregivers. Orphanet then updates the Nomenclature of RD not only following this evolution of knowledge in the research and clinical literature, but also by consulting experts of the domain. Rare disease inclusion and modification in the Orphanet Nomenclature is evaluated by Orphanet according to standardised procedures, working with international rare disease expert networks.
 In this sense, ICD-11 is not indended to replace ORPHAcodes, as it does not provide the expert curation to include newly described rare disease.
-_Of note, Orphanet will provide more than 4000 ORPHAcodes alignments with ICD-11 entities by the end of May 2023._
+
+Orphanet uses the following annotation system to define the nature of the correspondance between an ORPHAcode and the associated ICD-11 code(s): 
+
+**Proximity relationships:** 
+* **Exact**: The Orphanet entity designated by an ORPHAcode and the ICD-11 MMS code used have the same range of application, they describe the same pathological entity (The two concepts are equivalent)
+*  **BTNT** (broader term to narrower term): The Orphanet entity designated by an ORPHAcode has a broader range than the ICD-11 MMS code used to represent it (ORPHAcode is broader than the ICD-11 MMS code)
+* **NTBT** (narrower term to broader term): The Orphanet entity designated by an ORPHAcode has a narrower range than the ICD-11 MMS code used to represent it (ORPHAcode is narrower than the ICD-11 MMS code)
+* **ND** (not yet decided or unable to decide): is reserved for complex cases when the alignment cannot be qualified by any of the existing labels (not yet decided/unable to decide)
+	 
+**Specificity relationships:**  
+* **Specific code**: The Orphanet entity designated by an ORPHAcode corresponds specifically to one or several specific ICD-11 main term(s) in the MMS and has specific MMS code(s) (ORPHAcode has its own code in the ICD-11 MMS)
+* **Index term**: The Orphanet entity designated by an ORPHAcode corresponds to a term in the ICD-11 Foundation that does not have its own code in the ICD-11 MMS (Orphanet entity listed in the ICD-11 Foundation)
+* **Attributed code**: The Orphanet entity designated by an ORPHAcode has no matching terms at all in ICD-11 and the ICD-11 MMS code assigned corresponds to the closest entity according to Orphanet’s rules used (ICD-11 MMS code attributed by Orphanet)
 
 ### ICD-11 examples
 1. _Alexander disease (ORPHAcode:58)_ aligned to 8A44.2 in the MMS and 2023359698 in the foundation, Relation: Exact specific code  
 Orpha entity is displayed in the ICD-11 MMS terminology. Exactly the same concept.  
  
 2. _Rheumatic fever (ORPHAcode:3099)_ aligned to 1B40-1B41 in the MMS and 2058300982-535094176 respectively in the foundation, Relation: BTNT specific code 
-Orpha entity is broader than the ICD-11 MMS entity but they represent the same concept.   
+Orphanet entity is broader (=BTNT) than the ICD-11 MMS entity but they include the same concept (=specific code).    
  
-3. _Systemic monochloroacetate poisoning (ORPHAcode:90069)_ aligned to NE61 in the MMS and 1119330136 in the foundation, Relation: NTBT attributed  
-Orpha entity does not exist in ICD-11 MMS terminology, Orphanet attribute a code corresponding to the closest entity.  
+3. _Systemic monochloroacetate poisoning (ORPHAcode:90069)_ aligned to NE61 in the MMS, Relation: NTBT attributed  
+Orphanet entity is included in a broader entity (=NTBT) in the MMS and does not exist in the ICD-11 foundation. Orphanet has attributed an ICD-11 code to the closest concept. 
  
 4. _Kennedy disease (ORPHAcode:481)_ aligned to 8B61.4 in the MMS and 1604214898 in the foundation, Relation: NTBT index term 
-Orpha entity is displayed in foundation but not in the MMS (linearization effect), entity appears in the alphabetical index (_i.e. ICD-11 MMS search toolbar_)  
+Orphanet entity is included in a broader entity (=NTBT) in the MMS but displayed in the alphabetical index (i.e. ICD-11 MMS search toolbar) meaning that the entity exists in the foundation with a specific URI (=index term). 
 
 # [SNOMED-CT](https://www.snomed.org/)
 SNOMED-CT, as for “**Systematized Nomenclature of Medecine Clinical Terms**”, is a comprehensive, multilingual clinical healthcare terminology that enables the representation of clinical content in electronic health records and is currently used in more than eighty countries.  
