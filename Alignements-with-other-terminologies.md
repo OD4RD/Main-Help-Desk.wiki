@@ -91,16 +91,16 @@ Orphanet uses the following annotation system to define the nature of the corres
 
 ### ICD-11 examples
 1. _Alexander disease (ORPHAcode:58)_ aligned to 8A44.2 in the MMS and 2023359698 in the foundation, Relation: Exact specific code  
-Orpha entity is displayed in the ICD-11 MMS terminology. Exactly the same concept.  
+-> Orpha entity is displayed in the ICD-11 MMS terminology. Exactly the same concept.  
  
 2. _Rheumatic fever (ORPHAcode:3099)_ aligned to 1B40-1B41 in the MMS and 2058300982-535094176 respectively in the foundation, Relation: BTNT specific code 
-Orphanet entity is broader (=BTNT) than the ICD-11 MMS entity but they include the same concept (=specific code).    
+-> Orphanet entity is broader (=BTNT) than the ICD-11 MMS entity but they include the same concept (=specific code).    
  
 3. _Systemic monochloroacetate poisoning (ORPHAcode:90069)_ aligned to NE61 in the MMS, Relation: NTBT attributed  
-Orphanet entity is included in a broader entity (=NTBT) in the MMS and does not exist in the ICD-11 foundation. Orphanet has attributed an ICD-11 code to the closest concept. 
+-> Orphanet entity is included in a broader entity (=NTBT) in the MMS and does not exist in the ICD-11 foundation. Orphanet has attributed an ICD-11 code to the closest concept. 
  
 4. _Kennedy disease (ORPHAcode:481)_ aligned to 8B61.4 in the MMS and 1604214898 in the foundation, Relation: NTBT index term 
-Orphanet entity is included in a broader entity (=NTBT) in the MMS but displayed in the alphabetical index (i.e. ICD-11 MMS search toolbar) meaning that the entity exists in the foundation with a specific URI (=index term). 
+-> Orphanet entity is included in a broader entity (=NTBT) in the MMS but displayed in the alphabetical index (i.e. ICD-11 MMS search toolbar) meaning that the entity exists in the foundation with a specific URI (=index term). 
 
 # [SNOMED-CT](https://www.snomed.org/)
 SNOMED-CT, as for “**Systematized Nomenclature of Medecine Clinical Terms**”, is a comprehensive, multilingual clinical healthcare terminology that enables the representation of clinical content in electronic health records and is currently used in more than eighty countries.  
