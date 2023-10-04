@@ -1,14 +1,14 @@
 **European Reference Networks (ERNs)**, are virtual networks of expertise tackling Rare and complex Diseases management involving healthcare providers across Europe requiring highly specialized treatment and specific knowledge and resources.
 Orphanet as Rare Diseases Nomenclature reference provider closely collaborate with ERNs in order to update Rare Diseases knwlegde according to the medical and scientific specialists of the related field.
 
-For more information related to ERN: https://www.orpha.net/consor/cgi-bin/Clinics_ERN.php?lng=EN  
-For more the detailed procedure of Orphanet collaboration with Networks for expertise: https://www.orpha.net/orphacom/cahiers/docs/GB/eproc_Collaboration_networks_R1_Nom_Rev_Exp_EP_10.pdf
-
+For more information related to ERN: click [here](https://www.orpha.net/consor/cgi-bin/Clinics_ERN.php?lng=EN)
+For the detailed procedure of Orphanet collaboration with Networks for expertise: [Orphanet-ERN collaboration procedural document](https://www.orpha.net/orphacom/cahiers/docs/GB/eproc_Collaboration_networks_R1_Nom_Rev_Exp_EP_10.pdf)
 
 ![ERN_collab_status_Sept23](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/2c0b43e0-6bd0-4e08-af64-7eaf542283c9)
 
 
 **ERNs List (24)**
+
 [European Reference Network on Rare Bone Disorders - ERN BOND](https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&Expert=483639)
 
 [European Reference Network on Rare craniofacial anomalies and ENT disorders - ERN CRANIO](https://www.orpha.net/consor/cgi-bin/OC_Exp.php?lng=en&Expert=483641)
