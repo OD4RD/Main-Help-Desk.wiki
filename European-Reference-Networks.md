@@ -6,6 +6,7 @@ For more information related to ERNs: click [here](https://www.orpha.net/consor/
 For the detailed procedure of Orphanet collaboration with Networks for expertise: [Orphanet-ERN collaboration procedural document](https://www.orpha.net/orphacom/cahiers/docs/GB/eproc_Collaboration_networks_R1_Nom_Rev_Exp_EP_10.pdf)
 
 **Follow up table and status of ongoing Orphanet-ERN collaborations [September 2023]**
+
 ![ERN_collab_status_Sept23](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/2c0b43e0-6bd0-4e08-af64-7eaf542283c9)
 
 
