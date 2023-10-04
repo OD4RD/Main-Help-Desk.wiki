@@ -5,7 +5,7 @@ For more information related to ERN: https://www.orpha.net/consor/cgi-bin/Clinic
 For more the detailed procedure of Orphanet collaboration with Networks for expertise: https://www.orpha.net/orphacom/cahiers/docs/GB/eproc_Collaboration_networks_R1_Nom_Rev_Exp_EP_10.pdf
 
 
-![ERN_collab_status_Sept23](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/86a9a77a-a213-41c3-938e-c5b56b57adeb)
+![ERN_collab_status_Sept23](https://github.com/OD4RD/Main-Help-Desk/assets/104562554/2c0b43e0-6bd0-4e08-af64-7eaf542283c9)
 
 
 **ERNs List (24)**
