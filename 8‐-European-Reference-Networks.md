@@ -1,5 +1,5 @@
-**European Reference Networks (ERNs)**, are virtual networks of expertise tackling Rare and complex Diseases management involving healthcare providers across Europe requiring highly specialized treatment and specific knowledge and resources.
-Orphanet as Rare Diseases Nomenclature reference provider closely collaborate with ERNs in order to update Rare Diseases knwlegde according to the medical and scientific specialists of the related field.
+**European Reference Networks (ERNs)**, are virtual networks of expertise tackling rare and complex diseases management, requiring highly specialized treatment and resources, involving healthcare providers across Europe.
+Orphanet as rare diseases nomenclature reference provider closely collaborate with ERNs in order to update Rare Diseases knowlegde according to the medical and scientific specialists of the related fields.
 
 For more information related to ERNs: click [here](https://www.orpha.net/consor/cgi-bin/Clinics_ERN.php?lng=EN)
 
