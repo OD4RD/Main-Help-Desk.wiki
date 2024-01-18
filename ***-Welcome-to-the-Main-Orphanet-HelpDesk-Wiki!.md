@@ -2,8 +2,8 @@ To provide a sustainable and homogeneous, standardised support to the Rare Disea
 * ORPHAcodes and Nomenclature,
 * Orphanet classification,
 * Coding recommendations, 
-* Epidemiology of RD, 
+* Epidemiology in RD, 
 * Alignments with other terminologies,
 * Orphanet Tools,
 * Education and Communication, 
-* ERN collaborations
+* Orphanet - ERN collaborations
