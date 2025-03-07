@@ -10,4 +10,6 @@ To provide a sustainable and homogeneous, standardised support to the Rare Disea
 * Orphanet Tools,
 * Education and Communication, 
 * Orphanet - ERN collaborations
+* ORPHAcodes Technical Implementation
+* Guidance documents for ORPHAcoding implementation and exploitation
 
