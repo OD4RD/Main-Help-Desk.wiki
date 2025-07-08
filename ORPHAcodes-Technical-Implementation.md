@@ -14,7 +14,7 @@ The Orphanet nomenclature files for coding are delivered on an annual basis, in 
 Using Github functionalities, a technical user will have a full access to every “commit”, previous versions and changes.
 However, a “diff” excel file is provided with each release in the Nomenclature Pack files
 # Files and datasets format
-### What the Orphanet Nomenclature Pack zip archives contains?
+### What the Orphanet Nomenclature Pack zip archives contain?
 [https://www.orphacode.org/pack-nomenclature/](https://www.orphacode.org/pack-nomenclature/)
  
 The Orphanet nomenclature pack compiles various files (listed below) which provide the computable information necessary to achieve implementation of ORPHAcodes in health information systems, and ensure easier and accurate coding. These files are updated once a year, in 9 different languages: Czech, Dutch, English, French, German, Italian, Polish, Portuguese and Spanish. Excel and PDF files are available in English and are common to all Orphanet nomenclature pack.
